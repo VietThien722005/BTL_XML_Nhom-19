@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TaiKhoans>
+  <TaiKhoan>
+    <UserName>admin</UserName>
+    <Password>123</Password>
+    <VaiTro>GV</VaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <UserName>sv01</UserName>
+    <Password>123</Password>
+    <VaiTro>SV</VaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <UserName>tai</UserName>
+    <Password>123</Password>
+    <VaiTro>SV</VaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <UserName>tai1</UserName>
+    <Password>123</Password>
+    <VaiTro>GV</VaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <UserName>SV001</UserName>
+    <Password>123</Password>
+    <VaiTro>SV</VaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <UserName>SV002</UserName>
+    <Password>123</Password>
+    <VaiTro>SV</VaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <UserName>tai2</UserName>
+    <Password>123</Password>
+    <VaiTro>GV</VaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <UserName>thien</UserName>
+    <Password>123</Password>
+    <VaiTro>GV</VaiTro>
+  </TaiKhoan>
+</TaiKhoans>

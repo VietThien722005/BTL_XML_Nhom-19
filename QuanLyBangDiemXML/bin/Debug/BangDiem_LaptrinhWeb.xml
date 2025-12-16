@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<BangDiem MonHoc="Lập trình Web">
+  <SinhVien>
+    <MaSV>SV004</MaSV>
+    <HoTen>Phạm Thị Duyên</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Lập trình Web</MonHoc>
+    <DiemTB>4.63</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+</BangDiem>

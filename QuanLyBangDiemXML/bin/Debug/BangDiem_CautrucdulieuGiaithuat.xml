@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<BangDiem MonHoc="Cấu trúc dữ liệu &amp; Giải thuật">
+  <SinhVien>
+    <MaSV>SV003</MaSV>
+    <HoTen>Lê Văn Mạnh</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Cấu trúc dữ liệu &amp; Giải thuật</MonHoc>
+    <DiemTB>5.57</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+</BangDiem>

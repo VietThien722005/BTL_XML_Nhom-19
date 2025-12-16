@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<BangDiem MonHoc="Lập trình Windows">
+  <SinhVien>
+    <MaSV>SV001</MaSV>
+    <HoTen>Phan Huỳnh Viết Thiện</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>8.85</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+</BangDiem>

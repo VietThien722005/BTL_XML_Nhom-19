@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BangDiem>
+  <SinhVien>
+    <MaSV>SV001</MaSV>
+    <HoTen>Phan Huỳnh Viết Thiện</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>8.85</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV001</MaSV>
+    <HoTen>Phan Huỳnh Viết Thiện</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Công nghệ XML</MonHoc>
+    <DiemTB>8.30</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV001</MaSV>
+    <HoTen>Phan Huỳnh Viết Thiện</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Cơ sở dữ liệu</MonHoc>
+    <DiemTB>9.30</DiemTB>
+    <XepLoai>Xuất sắc</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV001</MaSV>
+    <HoTen>Phan Huỳnh Viết Thiện</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Cấu trúc dữ liệu &amp; Giải thuật</MonHoc>
+    <DiemTB>7.60</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV001</MaSV>
+    <HoTen>Phan Huỳnh Viết Thiện</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Lập trình Web</MonHoc>
+    <DiemTB>9.00</DiemTB>
+    <XepLoai>Xuất sắc</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV001</MaSV>
+    <HoTen>Phan Huỳnh Viết Thiện</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Mạng máy tính</MonHoc>
+    <DiemTB>8.35</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV001</MaSV>
+    <HoTen>Phan Huỳnh Viết Thiện</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Kỹ thuật phần mềm</MonHoc>
+    <DiemTB>8.90</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+
+  <SinhVien>
+    <MaSV>SV002</MaSV>
+    <HoTen>Hồ Thành Tài</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Cơ sở dữ liệu</MonHoc>
+    <DiemTB>7.17</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV002</MaSV>
+    <HoTen>Hồ Thành Tài</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Lập trình Web</MonHoc>
+    <DiemTB>8.00</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV002</MaSV>
+    <HoTen>Hồ Thành Tài</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Mạng máy tính</MonHoc>
+    <DiemTB>6.85</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV002</MaSV>
+    <HoTen>Hồ Thành Tài</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Hệ điều hành</MonHoc>
+    <DiemTB>8.25</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV002</MaSV>
+    <HoTen>Hồ Thành Tài</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>7.40</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV002</MaSV>
+    <HoTen>Hồ Thành Tài</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Cấu trúc dữ liệu &amp; Giải thuật</MonHoc>
+    <DiemTB>8.30</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV002</MaSV>
+    <HoTen>Hồ Thành Tài</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Trí tuệ nhân tạo cơ bản</MonHoc>
+    <DiemTB>6.95</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+
+  <SinhVien>
+    <MaSV>SV003</MaSV>
+    <HoTen>Lê Văn Mạnh</HoTen>
+    <Lop>Cơ khí 1</Lop>
+    <MonHoc>Cấu trúc dữ liệu &amp; Giải thuật</MonHoc>
+    <DiemTB>5.57</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV003</MaSV>
+    <HoTen>Lê Văn Mạnh</HoTen>
+    <Lop>Cơ khí 1</Lop>
+    <MonHoc>Toán rời rạc</MonHoc>
+    <DiemTB>8.45</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV003</MaSV>
+    <HoTen>Lê Văn Mạnh</HoTen>
+    <Lop>Cơ khí 1</Lop>
+    <MonHoc>Kỹ thuật phần mềm</MonHoc>
+    <DiemTB>6.00</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV003</MaSV>
+    <HoTen>Lê Văn Mạnh</HoTen>
+    <Lop>Cơ khí 1</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>7.30</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV003</MaSV>
+    <HoTen>Lê Văn Mạnh</HoTen>
+    <Lop>Cơ khí 1</Lop>
+    <MonHoc>Công nghệ XML</MonHoc>
+    <DiemTB>5.95</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV003</MaSV>
+    <HoTen>Lê Văn Mạnh</HoTen>
+    <Lop>Cơ khí 1</Lop>
+    <MonHoc>Hệ điều hành</MonHoc>
+    <DiemTB>7.05</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV003</MaSV>
+    <HoTen>Lê Văn Mạnh</HoTen>
+    <Lop>Cơ khí 1</Lop>
+    <MonHoc>Lập trình Web</MonHoc>
+    <DiemTB>6.45</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+
+  <SinhVien>
+    <MaSV>SV004</MaSV>
+    <HoTen>Phạm Thị Duyên</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Lập trình Web</MonHoc>
+    <DiemTB>4.63</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV004</MaSV>
+    <HoTen>Phạm Thị Duyên</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>5.30</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV004</MaSV>
+    <HoTen>Phạm Thị Duyên</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Hệ điều hành</MonHoc>
+    <DiemTB>6.45</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV004</MaSV>
+    <HoTen>Phạm Thị Duyên</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Công nghệ XML</MonHoc>
+    <DiemTB>3.90</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV004</MaSV>
+    <HoTen>Phạm Thị Duyên</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Kỹ thuật phần mềm</MonHoc>
+    <DiemTB>5.00</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV004</MaSV>
+    <HoTen>Phạm Thị Duyên</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Cấu trúc dữ liệu &amp; Giải thuật</MonHoc>
+    <DiemTB>4.80</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV004</MaSV>
+    <HoTen>Phạm Thị Duyên</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Toán rời rạc</MonHoc>
+    <DiemTB>6.00</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+
+  <SinhVien>
+    <MaSV>SV005</MaSV>
+    <HoTen>Hoàng Văn Nam</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Toán rời rạc</MonHoc>
+    <DiemTB>3.18</DiemTB>
+    <XepLoai>Kém</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV005</MaSV>
+    <HoTen>Hoàng Văn Nam</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Cấu trúc dữ liệu &amp; Giải thuật</MonHoc>
+    <DiemTB>4.85</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV005</MaSV>
+    <HoTen>Hoàng Văn Nam</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Cơ sở dữ liệu</MonHoc>
+    <DiemTB>5.55</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV005</MaSV>
+    <HoTen>Hoàng Văn Nam</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Mạng máy tính</MonHoc>
+    <DiemTB>4.30</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV005</MaSV>
+    <HoTen>Hoàng Văn Nam</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>5.00</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV005</MaSV>
+    <HoTen>Hoàng Văn Nam</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Công nghệ XML</MonHoc>
+    <DiemTB>3.95</DiemTB>
+    <XepLoai>Kém</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV005</MaSV>
+    <HoTen>Hoàng Văn Nam</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Hệ điều hành</MonHoc>
+    <DiemTB>4.95</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+
+  <SinhVien>
+    <MaSV>SV006</MaSV>
+    <HoTen>Võ Thị Hoa</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Mạng máy tính</MonHoc>
+    <DiemTB>8.50</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV006</MaSV>
+    <HoTen>Võ Thị Hoa</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>9.00</DiemTB>
+    <XepLoai>Xuất sắc</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV006</MaSV>
+    <HoTen>Võ Thị Hoa</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Công nghệ XML</MonHoc>
+    <DiemTB>8.20</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV006</MaSV>
+    <HoTen>Võ Thị Hoa</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Cơ sở dữ liệu</MonHoc>
+    <DiemTB>8.30</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV006</MaSV>
+    <HoTen>Võ Thị Hoa</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Trí tuệ nhân tạo cơ bản</MonHoc>
+    <DiemTB>8.85</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV006</MaSV>
+    <HoTen>Võ Thị Hoa</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Lập trình Web</MonHoc>
+    <DiemTB>8.15</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV006</MaSV>
+    <HoTen>Võ Thị Hoa</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Kỹ thuật phần mềm</MonHoc>
+    <DiemTB>9.35</DiemTB>
+    <XepLoai>Xuất sắc</XepLoai>
+  </SinhVien>
+
+  <SinhVien>
+    <MaSV>SV007</MaSV>
+    <HoTen>Đặng Văn Giang</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Hệ điều hành</MonHoc>
+    <DiemTB>6.17</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV007</MaSV>
+    <HoTen>Đặng Văn Giang</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Kỹ thuật phần mềm</MonHoc>
+    <DiemTB>7.45</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV007</MaSV>
+    <HoTen>Đặng Văn Giang</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Toán rời rạc</MonHoc>
+    <DiemTB>5.30</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV007</MaSV>
+    <HoTen>Đặng Văn Giang</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Trí tuệ nhân tạo cơ bản</MonHoc>
+    <DiemTB>4.95</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV007</MaSV>
+    <HoTen>Đặng Văn Giang</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>6.45</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV007</MaSV>
+    <HoTen>Đặng Văn Giang</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Cơ sở dữ liệu</MonHoc>
+    <DiemTB>7.05</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV007</MaSV>
+    <HoTen>Đặng Văn Giang</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Cấu trúc dữ liệu &amp; Giải thuật</MonHoc>
+    <DiemTB>5.95</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+
+  <SinhVien>
+    <MaSV>SV008</MaSV>
+    <HoTen>Ngô Thị Hằng</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Trí tuệ nhân tạo cơ bản</MonHoc>
+    <DiemTB>7.92</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV008</MaSV>
+    <HoTen>Ngô Thị Hằng</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Lập trình Web</MonHoc>
+    <DiemTB>8.45</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV008</MaSV>
+    <HoTen>Ngô Thị Hằng</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Mạng máy tính</MonHoc>
+    <DiemTB>8.05</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV008</MaSV>
+    <HoTen>Ngô Thị Hằng</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>7.15</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV008</MaSV>
+    <HoTen>Ngô Thị Hằng</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Công nghệ XML</MonHoc>
+    <DiemTB>8.00</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV008</MaSV>
+    <HoTen>Ngô Thị Hằng</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Cơ sở dữ liệu</MonHoc>
+    <DiemTB>7.35</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV008</MaSV>
+    <HoTen>Ngô Thị Hằng</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Kỹ thuật phần mềm</MonHoc>
+    <DiemTB>8.30</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+
+  <SinhVien>
+    <MaSV>SV009</MaSV>
+    <HoTen>Bùi Văn Ngọc</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Kỹ thuật phần mềm</MonHoc>
+    <DiemTB>5.92</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV009</MaSV>
+    <HoTen>Bùi Văn Ngọc</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Công nghệ XML</MonHoc>
+    <DiemTB>6.45</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV009</MaSV>
+    <HoTen>Bùi Văn Ngọc</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Cơ sở dữ liệu</MonHoc>
+    <DiemTB>7.30</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV009</MaSV>
+    <HoTen>Bùi Văn Ngọc</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Cấu trúc dữ liệu &amp; Giải thuật</MonHoc>
+    <DiemTB>5.30</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV009</MaSV>
+    <HoTen>Bùi Văn Ngọc</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Hệ điều hành</MonHoc>
+    <DiemTB>5.95</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV009</MaSV>
+    <HoTen>Bùi Văn Ngọc</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Toán rời rạc</MonHoc>
+    <DiemTB>6.05</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV009</MaSV>
+    <HoTen>Bùi Văn Ngọc</HoTen>
+    <Lop>Công nghệ thông tin 1</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>4.95</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+
+  <SinhVien>
+    <MaSV>SV010</MaSV>
+    <HoTen>Phan Thị Huyền</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Công nghệ XML</MonHoc>
+    <DiemTB>7.32</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV010</MaSV>
+    <HoTen>Phan Thị Huyền</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Lập trình Web</MonHoc>
+    <DiemTB>8.35</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV010</MaSV>
+    <HoTen>Phan Thị Huyền</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Mạng máy tính</MonHoc>
+    <DiemTB>8.85</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV010</MaSV>
+    <HoTen>Phan Thị Huyền</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Hệ điều hành</MonHoc>
+    <DiemTB>7.00</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV010</MaSV>
+    <HoTen>Phan Thị Huyền</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Kỹ thuật phần mềm</MonHoc>
+    <DiemTB>8.00</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV010</MaSV>
+    <HoTen>Phan Thị Huyền</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Toán rời rạc</MonHoc>
+    <DiemTB>7.20</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien>
+    <MaSV>SV010</MaSV>
+    <HoTen>Phan Thị Huyền</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Lập trình Windows</MonHoc>
+    <DiemTB>8.45</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+</BangDiem>

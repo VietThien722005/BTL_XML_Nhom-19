@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmgioithieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmgioithieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmgioithieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmgioithieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|d:\\xml\\quanlybangdiemxml (1)\\quanlybangdiemxml (1)\\quanlybangdiemxml\\frmgioithieu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmgioithieu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmbangdiem.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmbangdiem.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|d:\\xml\\quanlybangdiemxml (1)\\quanlybangdiemxml (1)\\quanlybangdiemxml\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|d:\\xml\\quanlybangdiemxml (1)\\quanlybangdiemxml (1)\\quanlybangdiemxml\\frmbaocao.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmbaocao.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|d:\\xml\\quanlybangdiemxml (1)\\quanlybangdiemxml (1)\\quanlybangdiemxml\\taikhoan.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:taikhoan.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmhososv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmhososv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmlop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmlop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmbangdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmbangdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmlop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmlop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\bangdiem.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:bangdiem.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmbangdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmbangdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmhososv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmhososv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmhuongdan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155E79A0-0066-48B5-B7B8-12133142232D}|QuanLyBangDiemXML.csproj|solutionrelative:frmhuongdan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 260,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Database.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Database.cs",
+              "RelativeDocumentMoniker": "Database.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Database.cs",
+              "RelativeToolTip": "Database.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:53:18.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:25:17.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmBaoCao.cs [Design]",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBaoCao.cs",
+              "RelativeDocumentMoniker": "frmBaoCao.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBaoCao.cs [Design]",
+              "RelativeToolTip": "frmBaoCao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:38:43.406Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmHoSoSV.cs [Design]",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmHoSoSV.cs",
+              "RelativeDocumentMoniker": "frmHoSoSV.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmHoSoSV.cs [Design]",
+              "RelativeToolTip": "frmHoSoSV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:10:04.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T13:21:19.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmGioiThieu.cs [Design]",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmGioiThieu.cs",
+              "RelativeDocumentMoniker": "frmGioiThieu.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmGioiThieu.cs [Design]",
+              "RelativeToolTip": "frmGioiThieu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:22:44.93Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmGioiThieu.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmGioiThieu.cs",
+              "RelativeDocumentMoniker": "frmGioiThieu.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmGioiThieu.cs",
+              "RelativeToolTip": "frmGioiThieu.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAmwJkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:04:21.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmGioiThieu.resx",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmGioiThieu.resx",
+              "RelativeDocumentMoniker": "frmGioiThieu.resx",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmGioiThieu.resx",
+              "RelativeToolTip": "frmGioiThieu.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-16T11:38:45.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmBaoCao.Designer.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBaoCao.Designer.cs",
+              "RelativeDocumentMoniker": "frmBaoCao.Designer.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBaoCao.Designer.cs",
+              "RelativeToolTip": "frmBaoCao.Designer.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAYwAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T11:04:00.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmBangDiem.Designer.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBangDiem.Designer.cs",
+              "RelativeDocumentMoniker": "frmBangDiem.Designer.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBangDiem.Designer.cs",
+              "RelativeToolTip": "frmBangDiem.Designer.cs",
+              "ViewState": "AgIAACMBAAAAAAAAAAAYwHkBAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:57:45.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaiKhoan.xml",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\TaiKhoan.xml",
+              "RelativeDocumentMoniker": "TaiKhoan.xml",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\TaiKhoan.xml",
+              "RelativeToolTip": "TaiKhoan.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-16T11:00:18.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Session.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Session.cs",
+              "RelativeDocumentMoniker": "Session.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Session.cs",
+              "RelativeToolTip": "Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T13:31:22.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "E:\\DownLoad\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:54:51.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmLop.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmLop.cs",
+              "RelativeDocumentMoniker": "frmLop.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmLop.cs",
+              "RelativeToolTip": "frmLop.cs",
+              "ViewState": "AgIAAIUBAAAAAAAAAAAYwJgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:09:17.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmLop.cs [Design]",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmLop.cs",
+              "RelativeDocumentMoniker": "frmLop.cs",
+              "ToolTip": "E:\\DownLoad\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmLop.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:04:30.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmBangDiem.cs [Design]",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBangDiem.cs",
+              "RelativeDocumentMoniker": "frmBangDiem.cs",
+              "ToolTip": "E:\\DownLoad\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBangDiem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:57:48.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:38:53.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "E:\\DownLoad\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:42:41.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmMain.cs",
+              "RelativeToolTip": "frmMain.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAowNwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:54:53.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BangDiem.xslt",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\BangDiem.xslt",
+              "RelativeDocumentMoniker": "BangDiem.xslt",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\BangDiem.xslt",
+              "RelativeToolTip": "BangDiem.xslt",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAwwKUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-11-30T18:30:18.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmThongKe.cs [Design]",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmThongKe.cs",
+              "RelativeDocumentMoniker": "frmThongKe.cs",
+              "ToolTip": "E:\\DownLoad\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:16:47.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmBangDiem.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBangDiem.cs",
+              "RelativeDocumentMoniker": "frmBangDiem.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBangDiem.cs",
+              "RelativeToolTip": "frmBangDiem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:44:03.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmBaoCao.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBaoCao.cs",
+              "RelativeDocumentMoniker": "frmBaoCao.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmBaoCao.cs",
+              "RelativeToolTip": "frmBaoCao.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:45:51.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-16T07:58:49.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "frmMonHoc.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmMonHoc.cs",
+              "RelativeDocumentMoniker": "frmMonHoc.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmMonHoc.cs",
+              "RelativeToolTip": "frmMonHoc.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAA3wJgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:11:01.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmHoSoSV.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmHoSoSV.cs",
+              "RelativeDocumentMoniker": "frmHoSoSV.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmHoSoSV.cs",
+              "RelativeToolTip": "frmHoSoSV.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwEkAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:47:18.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frmThongKe.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmThongKe.cs",
+              "RelativeDocumentMoniker": "frmThongKe.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmThongKe.cs",
+              "RelativeToolTip": "frmThongKe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:49:54.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frmHuongDan.cs",
+              "DocumentMoniker": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmHuongDan.cs",
+              "RelativeDocumentMoniker": "frmHuongDan.cs",
+              "ToolTip": "D:\\XML\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML (1)\\QuanLyBangDiemXML\\frmHuongDan.cs",
+              "RelativeToolTip": "frmHuongDan.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAmwBgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:05:00.564Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

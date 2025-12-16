@@ -1,0 +1,59 @@
+D:\XML\QuanLyBangDiemXML\bin\Debug\QuanLyBangDiemXML.exe.config
+D:\XML\QuanLyBangDiemXML\bin\Debug\QuanLyBangDiemXML.exe
+D:\XML\QuanLyBangDiemXML\bin\Debug\QuanLyBangDiemXML.pdb
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.csproj.AssemblyReference.cache
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmDangNhap.resources
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmBangDiem.resources
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmBaoCao.resources
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmHoSoSV.resources
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmMain.resources
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmThongKe.resources
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.Properties.Resources.resources
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.csproj.GenerateResource.cache
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.csproj.CoreCompileInputs.cache
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.exe
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.pdb
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.exe.config
+D:\XML\QuanLyBangDiemXML\bin\Debug\BangDiem.xslt
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmMonHoc.resources
+D:\XML\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmLop.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\bin\Debug\BangDiem.xslt
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\bin\Debug\QuanLyBangDiemXML.exe.config
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\bin\Debug\QuanLyBangDiemXML.exe
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\bin\Debug\QuanLyBangDiemXML.pdb
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.csproj.AssemblyReference.cache
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.exe.config
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmDangNhap.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmBangDiem.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmBaoCao.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmHoSoSV.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmLop.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmMain.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmMonHoc.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmThongKe.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.Properties.Resources.resources
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.csproj.GenerateResource.cache
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.csproj.CoreCompileInputs.cache
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.exe
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.pdb
+E:\DownLoad\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmGioiThieu.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\bin\Debug\BangDiem.xslt
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\bin\Debug\QuanLyBangDiemXML.exe.config
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\bin\Debug\QuanLyBangDiemXML.exe
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\bin\Debug\QuanLyBangDiemXML.pdb
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.csproj.AssemblyReference.cache
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.exe.config
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmDangNhap.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmBangDiem.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmBaoCao.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmGioiThieu.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmHoSoSV.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmLop.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmMain.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmMonHoc.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.frmThongKe.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.Properties.Resources.resources
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.csproj.GenerateResource.cache
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.csproj.CoreCompileInputs.cache
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.exe
+D:\XML\QuanLyBangDiemXML (1)\QuanLyBangDiemXML (1)\QuanLyBangDiemXML\obj\Debug\QuanLyBangDiemXML.pdb

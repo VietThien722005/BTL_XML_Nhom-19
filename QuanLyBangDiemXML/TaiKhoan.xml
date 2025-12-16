@@ -1,0 +1,12 @@
+﻿<TaiKhoans>
+	<TaiKhoan>
+		<UserName>gv1</UserName>
+		<Password>123</Password>
+		<VaiTro>GV</VaiTro>
+	</TaiKhoan>
+	<TaiKhoan>
+		<UserName>sv1</UserName>
+		<Password>123</Password>
+		<VaiTro>SV</VaiTro>
+	</TaiKhoan>
+</TaiKhoans>

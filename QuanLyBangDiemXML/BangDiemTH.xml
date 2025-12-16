@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BangDiem>
+  <SinhVien MaSV="SV001">
+    <HoTen>Nguyễn Văn A</HoTen>
+    <Lop>CTK42</Lop>
+    <MonHoc>Lập trình C#</MonHoc>
+    <DiemCC>9</DiemCC>
+    <DiemGK>8,5</DiemGK>
+    <DiemCK>9</DiemCK>
+    <DiemTB>8,85</DiemTB>
+    <XepLoai>Giỏi</XepLoai>
+  </SinhVien>
+  <SinhVien MaSV="SV002">
+    <HoTen>Trần Thị B</HoTen>
+    <Lop>CTK42</Lop>
+    <MonHoc>Cơ sở dữ liệu</MonHoc>
+    <DiemCC>7,5</DiemCC>
+    <DiemGK>7</DiemGK>
+    <DiemCK>7,2</DiemCK>
+    <DiemTB>7,17</DiemTB>
+    <XepLoai>Khá</XepLoai>
+  </SinhVien>
+  <SinhVien MaSV="SV003">
+    <HoTen>Lê Văn C</HoTen>
+    <Lop>CTK43</Lop>
+    <MonHoc>Cấu trúc dữ liệu</MonHoc>
+    <DiemCC>5</DiemCC>
+    <DiemGK>5,5</DiemGK>
+    <DiemCK>5,7</DiemCK>
+    <DiemTB>5,57</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+  <SinhVien MaSV="SV004">
+    <HoTen>Phạm Thị D</HoTen>
+    <Lop>CTK43</Lop>
+    <MonHoc>Lập trình Web</MonHoc>
+    <DiemCC>4</DiemCC>
+    <DiemGK>4,5</DiemGK>
+    <DiemCK>4,8</DiemCK>
+    <DiemTB>4,63</DiemTB>
+    <XepLoai>Yếu</XepLoai>
+  </SinhVien>
+  <SinhVien MaSV="SV005">
+    <HoTen>Hoàng Văn E</HoTen>
+    <Lop>CTK42</Lop>
+    <MonHoc>Toán rời rạc</MonHoc>
+    <DiemCC>3</DiemCC>
+    <DiemGK>3</DiemGK>
+    <DiemCK>3,3</DiemCK>
+    <DiemTB>3,18</DiemTB>
+    <XepLoai>Kém</XepLoai>
+  </SinhVien>
+</BangDiem>

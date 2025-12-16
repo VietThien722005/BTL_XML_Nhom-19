@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<BangDiem MonHoc="Hệ điều hành">
+  <SinhVien>
+    <MaSV>SV007</MaSV>
+    <HoTen>Đặng Văn Giang</HoTen>
+    <Lop>Công nghệ thông tin 2</Lop>
+    <MonHoc>Hệ điều hành</MonHoc>
+    <DiemTB>6.17</DiemTB>
+    <XepLoai>Trung bình</XepLoai>
+  </SinhVien>
+</BangDiem>
